@@ -62,7 +62,8 @@ test("published content excludes private names and excluded subjects", () => {
   // Private terms live in an untracked file (.private/forbidden-terms.txt, one per line).
   const termsFile = ".private/forbidden-terms.txt";
   if (!existsSync(termsFile)) return;
-  const terms = readFileSync(termsFile, "utf8").split("\n").map((t) => t.trim()).filter(Boolean);
+  // KnackLabs is now explicitly named in the public portfolio.
+  const terms = readFileSync(termsFile, "utf8").split("\n").map((t) => t.trim()).filter((term) => term && term.toLowerCase() !== "knacklabs");
   if (terms.length === 0) return;
   const forbidden = new RegExp(terms.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|"), "i");
   assert.doesNotMatch(JSON.stringify({ site, projects }), forbidden);
@@ -78,12 +79,17 @@ test("published content excludes private names and excluded subjects", () => {
 });
 
 test("profile links skip empty URLs and contact is configured", () => {
-  const expected = ["Email", "GitHub", "LinkedIn", "Upwork", "Fiverr"].filter(
-    (label) => label !== "Upwork" || site.upworkUrl,
-  ).filter((label) => label !== "Fiverr" || site.fiverrUrl);
   assert.deepEqual(
     profileLinks().map((link) => link.label),
-    expected,
+    ["Email", "GitHub", "LinkedIn"],
   );
-  assert.equal(site.emailUrl, `mailto:${site.email}?subject=Project%20enquiry`);
+  assert.equal(site.emailUrl, `mailto:${site.email}?subject=Opportunity`);
+});
+
+test("job-seeker portfolio publishes a resume without freelance offerings", () => {
+  assert.ok(existsSync("public/resume.pdf"));
+  assert.equal(Reflect.get(site, "resumeUrl"), "/resume.pdf");
+  for (const key of ["services", "process", "upworkUrl", "fiverrUrl"]) {
+    assert.equal(Object.hasOwn(site, key), false, `${key} should be removed`);
+  }
 });

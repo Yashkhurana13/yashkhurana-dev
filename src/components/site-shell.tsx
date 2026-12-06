@@ -13,13 +13,13 @@ export function Header() {
         </Link>
         <nav aria-label="Main navigation">
           <Link href="/#work">Work</Link>
-          <Link href="/#services">Services</Link>
           <Link href="/#about">About</Link>
+          <a href={site.resumeUrl}>Resume</a>
         </nav>
         <div className="header-actions">
           <ThemeToggle />
           <a className="button button-small" href={site.emailUrl}>
-            Hire me
+            Email me
             <Arrow diagonal />
           </a>
         </div>
@@ -65,7 +65,7 @@ export function Footer() {
       <p>
         © {new Date().getFullYear()} {site.name}
       </p>
-      <p>Based in Hyderabad. Working worldwide.</p>
+      <p>Based in Hyderabad. Open to remote or relocation.</p>
       <nav aria-label="Social links">
         {profileLinks().map((link) => (
           <a key={link.label} href={link.href}>

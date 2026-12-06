@@ -41,7 +41,7 @@ export default async function OpenGraphImage() {
       >
         <span>{site.name}</span>
         <span style={{ color: "#3d7a52", fontSize: 19 }}>
-          Available for freelance work
+          Open to internships → full-time
         </span>
       </div>
       <div

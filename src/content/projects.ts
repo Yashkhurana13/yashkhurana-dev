@@ -30,7 +30,7 @@ export const projects: Project[] = [
     category: "ai",
     tag: "AI agent · Professional work",
     summary:
-      "Give it a tender website and it explores the site, writes a scraper, tests it and fixes its own errors until it works. Used on 280+ real government tender websites.",
+      "Give it a tender website and it explores the site, writes a scraper, tests it and fixes its own errors until it works. Used by QA on 280+ government tender websites.",
     tech: ["TypeScript", "LLM agents", "MCP tools", "browser automation"],
     demoUrl: "",
     image: "",

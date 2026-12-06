@@ -21,7 +21,11 @@ export default function Home() {
         <p className="hero-intro">{site.hero.intro}</p>
         <div className="hero-actions">
           <a className="button" href={site.emailUrl}>
-            Start a project
+            Email me
+            <Arrow diagonal />
+          </a>
+          <a className="button button-secondary" href={site.resumeUrl}>
+            Download resume
             <Arrow diagonal />
           </a>
           <a className="work-jump" href="#work">
@@ -48,41 +52,23 @@ export default function Home() {
         <WorkGrid projects={projects} />
       </section>
       <section
-        id="services"
+        id="strengths"
         className="services-section section"
-        aria-labelledby="services-heading"
+        aria-labelledby="strengths-heading"
         data-reveal
       >
-        <h2 id="services-heading">What I can build for you</h2>
+        <h2 id="strengths-heading">What I bring to a team</h2>
         <div className="services-grid">
-          {site.services.map((service) => (
-            <article key={service.title}>
+          {site.strengths.map((strength) => (
+            <article key={strength.title}>
               <div className="service-icon">
-                <ServiceIcon kind={service.symbol} />
+                <ServiceIcon kind={strength.symbol} />
               </div>
-              <h3>{service.title}</h3>
-              <p>{service.description}</p>
+              <h3>{strength.title}</h3>
+              <p>{strength.description}</p>
             </article>
           ))}
         </div>
-      </section>
-      <section
-        className="process-section section"
-        aria-labelledby="process-heading"
-        data-reveal
-      >
-        <h2 id="process-heading">How we work</h2>
-        <ol className="process-grid">
-          {site.process.map((step, i) => (
-            <li key={step.title}>
-              <span className="step-number" aria-hidden="true">
-                0{i + 1}
-              </span>
-              <h3>{step.title}</h3>
-              <p>{step.description}</p>
-            </li>
-          ))}
-        </ol>
       </section>
       <section
         id="about"
