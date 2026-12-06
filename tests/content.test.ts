@@ -62,8 +62,7 @@ test("published content excludes private names and excluded subjects", () => {
   // Private terms live in an untracked file (.private/forbidden-terms.txt, one per line).
   const termsFile = ".private/forbidden-terms.txt";
   if (!existsSync(termsFile)) return;
-  // KnackLabs is now explicitly named in the public portfolio.
-  const terms = readFileSync(termsFile, "utf8").split("\n").map((t) => t.trim()).filter((term) => term && term.toLowerCase() !== "knacklabs");
+  const terms = readFileSync(termsFile, "utf8").split("\n").map((t) => t.trim()).filter(Boolean);
   if (terms.length === 0) return;
   const forbidden = new RegExp(terms.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|"), "i");
   assert.doesNotMatch(JSON.stringify({ site, projects }), forbidden);

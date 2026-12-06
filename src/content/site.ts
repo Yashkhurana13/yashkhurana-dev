@@ -8,13 +8,13 @@ export const site = {
   linkedinUrl: "https://www.linkedin.com/in/yashkhurana13",
   title: "Yash Khurana — AI engineer: LLM agents & full-stack",
   description:
-    "Yash Khurana builds LLM agents and full-stack web apps. B.Tech 2027, shipping production AI agents at KnackLabs. Open to internships that lead to full-time.",
+    "Yash Khurana builds LLM agents and full-stack web apps. B.Tech 2027, shipping production AI agents at an AI product studio. Open to internships that lead to full-time.",
   hero: {
     eyebrow: "Open to internships → full-time · available now",
     heading: "AI agents and web apps,",
     accent: "built to earn their keep.",
     intro:
-      "I'm Yash, a CS student (B.Tech 2027) who ships production AI agents. At KnackLabs I built an agent that writes, tests and repairs its own web scrapers, used by QA across 280+ tender sites. I'm looking for an early-stage startup where I can grow into a full-time engineer.",
+      "I'm Yash, a CS student (B.Tech 2027) who ships production AI agents. At an AI product studio I built an agent that writes, tests and repairs its own web scrapers, used by QA across 280+ tender sites. I'm looking for an early-stage startup where I can grow into a full-time engineer.",
   },
   skills: [
     "Python",
