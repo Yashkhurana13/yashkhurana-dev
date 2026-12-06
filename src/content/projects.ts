@@ -114,7 +114,7 @@ export const projects: Project[] = [
       "A salon booking platform: time-slot booking, customer and admin dashboards, OTP login, Razorpay payments and refunds, and an AI support assistant.",
     tech: ["Django", "Python", "MySQL", "Razorpay", "Gemini"],
     githubUrl: "https://github.com/Yashkhurana13/royal-barber",
-    demoUrl: "",
+    demoUrl: "https://royalbarber.yashkhurana.dev",
     image: "",
     cover: "barber",
     details: {
@@ -124,7 +124,7 @@ export const projects: Project[] = [
         "A salon booking platform with customer and admin dashboards, OTP login, Razorpay payments and refunds, and an AI support assistant.",
       how: "Django and MySQL support bookings and dashboards. Customers log in with an OTP, book a time slot and pay through Razorpay. Gemini powers the support assistant.",
       results:
-        "A complete booking flow, with separate customer and admin views and support for payments and refunds.",
+        "Live at royalbarber.yashkhurana.dev with demo logins: booking with 10-minute slot holds, server-verified Razorpay payments and refunds, and 441 automated tests.",
     },
   },
   {
