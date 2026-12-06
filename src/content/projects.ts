@@ -92,7 +92,7 @@ export const projects: Project[] = [
       "sandboxed iframes + CSP",
     ],
     githubUrl: "https://github.com/Yashkhurana13/blink",
-    demoUrl: "",
+    demoUrl: "https://blink.yashkhurana.dev",
     image: "",
     cover: "blink",
     details: {
@@ -102,7 +102,7 @@ export const projects: Project[] = [
         "A prompt-to-app experience: describe an idea in one sentence, watch the code stream in, then try and remix the result in plain English.",
       how: "A TypeScript and Node app streams generated code using server-sent events (SSE). The generated app runs in a sandboxed iframe with a Content Security Policy (CSP).",
       results:
-        "A working web app or game that can be tried in the sandbox and remixed through another prompt.",
+        "Live at blink.yashkhurana.dev: a working web app or game in about 5 seconds, which you can try in the sandbox and remix with another prompt.",
     },
   },
   {
@@ -113,7 +113,7 @@ export const projects: Project[] = [
     summary:
       "A salon booking platform: time-slot booking, customer and admin dashboards, OTP login, Razorpay payments and refunds, and an AI support assistant.",
     tech: ["Django", "Python", "MySQL", "Razorpay", "Gemini"],
-    githubUrl: "https://github.com/Yashkhurana13/my-salon-website",
+    githubUrl: "https://github.com/Yashkhurana13/royal-barber",
     demoUrl: "",
     image: "",
     cover: "barber",
