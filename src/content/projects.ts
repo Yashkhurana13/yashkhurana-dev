@@ -1,6 +1,5 @@
-export type ProjectCategory = "ai" | "web" | "mobile";
-export type ProjectCover =
-  "tender" | "slack" | "screenly" | "twiggy" | "smartbite";
+export type ProjectCategory = "ai" | "web";
+export type ProjectCover = "tender" | "slack" | "screenly" | "twiggy";
 
 export type Project = {
   slug: string;
@@ -120,28 +119,6 @@ export const projects: Project[] = [
       how: "The model only suggests. Code enforces diet, allergy and budget limits and reads the final yes, and the model never receives the ID needed to place an order. If one model is busy, the next takes over, and a basic mode keeps ordering working without any AI.",
       results:
         "Live with ready-made demo profiles. Replies that need an AI model took about 2.4 seconds (median) in the latest test run.",
-    },
-  },
-  {
-    slug: "smartbite",
-    title: "SmartBite",
-    category: "mobile",
-    tag: "Mobile app · AI",
-    summary:
-      "An Android app that recognises food from a photo, tracks meals and nutrition against your goal, sends reminders and exports PDF reports.",
-    tech: ["Kotlin", "Jetpack Compose", "Firebase", "ML Kit"],
-    githubUrl: "https://github.com/Yashkhurana13/ai_food_intaker",
-    demoUrl: "",
-    image: "",
-    cover: "smartbite",
-    details: {
-      problem:
-        "Tracking meals means identifying food, recording nutrition and keeping that information connected to a personal goal.",
-      built:
-        "An Android app that recognises food from a photo, tracks meals and nutrition, sends reminders and exports PDF reports.",
-      how: "Kotlin and Jetpack Compose provide the Android interface. ML Kit supports food recognition, with Firebase supporting the app's data. Meal and nutrition tracking follows the user's goal.",
-      results:
-        "Photo-based food recognition, goal-based meal tracking, reminders and exportable PDF reports in one Android app.",
     },
   },
 ];

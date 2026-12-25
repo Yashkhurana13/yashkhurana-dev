@@ -6,7 +6,6 @@ const palettes = {
   slack: "#e9e3ed",
   screenly: "#dfe8ee",
   twiggy: "#ead8ca",
-  smartbite: "#dfe9d9",
 };
 
 function Check({ x, y }: { x: number; y: number }) {
@@ -26,7 +25,7 @@ export function ProjectCover({ project }: { project: Project }) {
           src={project.image}
           alt={`${project.title} preview`}
           fill
-          sizes="(max-width: 720px) 100vw, (max-width: 1050px) 50vw, 33vw"
+          sizes="(max-width: 720px) 100vw, 50vw"
         />
       </div>
     );
@@ -351,122 +350,6 @@ export function ProjectCover({ project }: { project: Project }) {
                 <text x="84" y="128" textAnchor="middle" fontSize="10" fill="#fff8ec">
                   Confirm order
                 </text>
-              </g>
-            </>
-          )}
-          {project.cover === "smartbite" && (
-            <>
-              <circle cx="160" cy="180" r="124" fill="#cfdcbe" />
-              <circle
-                cx="160"
-                cy="180"
-                r="96"
-                fill="#f4f3e7"
-                stroke="#b2c4a0"
-                strokeWidth="2"
-              />
-              <circle cx="160" cy="180" r="73" fill="#e8e8d4" />
-              <path
-                d="M113 160c-29-33 6-59 27-33 8-39 45-22 33 6 37-14 50 26 16 35 20 31-14 51-33 22-19 28-53 5-27-23Z"
-                fill="#67834d"
-              />
-              <path
-                d="m149 141 22 54m-47-43 51 16"
-                stroke="#a5b782"
-                strokeWidth="3"
-              />
-              <ellipse
-                cx="136"
-                cy="208"
-                rx="24"
-                ry="12"
-                transform="rotate(25 136 208)"
-                fill="#c98d55"
-              />
-              <ellipse
-                cx="185"
-                cy="197"
-                rx="17"
-                ry="25"
-                transform="rotate(34 185 197)"
-                fill="#d4b479"
-              />
-              <circle cx="121" cy="177" r="9" fill="#b75b3e" />
-              <circle cx="180" cy="148" r="8" fill="#b75b3e" />
-              <g transform="translate(306 25) rotate(7 87 145)">
-                <rect width="174" height="295" rx="25" fill="#324b37" />
-                <rect
-                  x="7"
-                  y="7"
-                  width="160"
-                  height="281"
-                  rx="20"
-                  fill="#fafbf2"
-                />
-                <rect
-                  x="62"
-                  y="13"
-                  width="50"
-                  height="10"
-                  rx="5"
-                  fill="#324b37"
-                />
-                <text
-                  x="21"
-                  y="52"
-                  fontFamily="Georgia, serif"
-                  fontSize="21"
-                  fill="#324b37"
-                >
-                  SmartBite
-                </text>
-                <text x="21" y="73" fontSize="9" fill="#758264">
-                  A little closer to your goal.
-                </text>
-                <circle
-                  cx="87"
-                  cy="132"
-                  r="38"
-                  fill="none"
-                  stroke="#e0e8d4"
-                  strokeWidth="8"
-                />
-                <path
-                  d="M87 94a38 38 0 1 1-36 51"
-                  fill="none"
-                  stroke="#7d975d"
-                  strokeWidth="8"
-                  strokeLinecap="round"
-                />
-                <path
-                  d="m76 132 7 7 16-17"
-                  stroke="#607e44"
-                  strokeWidth="3"
-                  fill="none"
-                />
-                <text x="21" y="197" fontSize="10" fill="#324b37">
-                  Today’s nutrition
-                </text>
-                {[94, 69, 108].map((w, i) => (
-                  <g key={i}>
-                    <rect
-                      x="21"
-                      y={211 + i * 19}
-                      width="132"
-                      height="6"
-                      rx="3"
-                      fill="#e4e9db"
-                    />
-                    <rect
-                      x="21"
-                      y={211 + i * 19}
-                      width={w}
-                      height="6"
-                      rx="3"
-                      fill={["#7d975d", "#c1ab76", "#b58260"][i]}
-                    />
-                  </g>
-                ))}
               </g>
             </>
           )}

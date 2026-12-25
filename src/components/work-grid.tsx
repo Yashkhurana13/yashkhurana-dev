@@ -10,7 +10,6 @@ const filters: { label: string; value: "all" | ProjectCategory }[] = [
   { label: "All", value: "all" },
   { label: "AI agents", value: "ai" },
   { label: "Web apps", value: "web" },
-  { label: "Mobile", value: "mobile" },
 ];
 
 export function WorkGrid({ projects }: { projects: Project[] }) {
