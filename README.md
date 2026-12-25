@@ -19,14 +19,14 @@ pnpm test
 pnpm build
 ```
 
-`pnpm build` generates the static website in `out/`. The build includes all six project pages, the 404 page, sitemap, robots file and generated Open Graph image. On Vercel, use the Next.js preset; no environment variables or backend are needed.
+`pnpm build` generates the static website in `out/`. The build includes all five project pages, the 404 page, sitemap, robots file and generated Open Graph image. On Vercel, use the Next.js preset; no environment variables or backend are needed.
 
 ## Updating content
 
 - `src/content/site.ts`: name, email, profile links, services and home page copy. Upwork and Fiverr are hidden until their URLs are set.
 - `src/content/projects.ts`: project copy, categories, technology, case studies and links. Set `demoUrl` to replace “Live demo — soon” with a live demo button.
-- Set a project's `image` to an image path in `public/` (for example `/projects/blink.webp`) to replace its designed cover. Keep the same aspect ratio to preserve the card layout.
-- `src/components/project-cover.tsx`: the six original SVG cover illustrations. They are illustrative compositions, not internal product screenshots.
+- Set a project's `image` to an image path in `public/` (for example `/projects/screenly.webp`) to replace its designed cover. Keep the same aspect ratio to preserve the card layout.
+- `src/components/project-cover.tsx`: the five original SVG cover illustrations. They are illustrative compositions, not internal product screenshots.
 
 The theme follows the operating system until changed with the theme button. That preference is saved locally. Scroll reveals respect reduced motion and content remains visible without JavaScript.
 

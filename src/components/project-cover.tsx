@@ -4,9 +4,8 @@ import type { Project } from "@/content/projects";
 const palettes = {
   tender: "#e5ebe1",
   slack: "#e9e3ed",
-  blink: "#dfe8ee",
-  barber: "#ead8ca",
-  expenses: "#ede7d3",
+  screenly: "#dfe8ee",
+  twiggy: "#ead8ca",
   smartbite: "#dfe9d9",
 };
 
@@ -209,268 +208,148 @@ export function ProjectCover({ project }: { project: Project }) {
               </g>
             </>
           )}
-          {project.cover === "blink" && (
+          {project.cover === "screenly" && (
             <>
-              <path
-                d="M48 0v340M128 0v340M208 0v340M288 0v340M368 0v340M448 0v340M528 0v340M0 60h560M0 140h560M0 220h560M0 300h560"
-                stroke="#cddbe4"
-              />
-              <g transform="translate(66 45) rotate(-3 210 113)">
+              <circle cx="275" cy="170" r="136" fill="none" stroke="#c7d6df" />
+              <circle cx="275" cy="170" r="104" fill="none" stroke="#c7d6df" />
+              <g transform="translate(48 49) rotate(-5 128 105)">
                 <rect
-                  width="430"
-                  height="229"
+                  width="256"
+                  height="211"
                   rx="10"
-                  fill="#fafcfb"
+                  fill="#f8fbfc"
                   stroke="#b9cbd7"
                 />
-                <path d="M0 30h430" stroke="#d3dfe5" />
-                <circle cx="16" cy="15" r="3" fill="#b7c7cf" />
-                <circle cx="27" cy="15" r="3" fill="#b7c7cf" />
-                <circle cx="38" cy="15" r="3" fill="#b7c7cf" />
-                <text x="187" y="19" fontSize="10" fill="#627883">
-                  blink
+                <path d="M0 34h256" stroke="#d3dfe5" />
+                <circle cx="18" cy="17" r="3" fill="#6d8b9b" />
+                <text x="29" y="21" fontSize="9" fill="#526c7b">
+                  SCREENLY / LIVE CALL
                 </text>
-                <path d="M174 31v198" stroke="#d3dfe5" />
-                <g fill="#6a8a9c" fontFamily="monospace" fontSize="10">
-                  <text x="17" y="64">
-                    const idea = prompt;
-                  </text>
-                  <text x="17" y="86">
-                    async function build()
-                  </text>
-                  <text x="28" y="108">
-                    stream(idea);
-                  </text>
-                  <text x="28" y="130">
-                    render(app);
-                  </text>
-                  <text x="17" y="152">
-                    {"// make it yours"}
-                  </text>
-                </g>
-                <rect
-                  x="194"
-                  y="50"
-                  width="216"
-                  height="158"
-                  rx="6"
-                  fill="#efbd65"
+                <text x="18" y="62" fontSize="12" fill="#304b5b" fontWeight="bold">
+                  Engineering interview
+                </text>
+                <rect x="18" y="79" width="220" height="60" rx="6" fill="#e8eff3" />
+                <path
+                  d="M30 109h196"
+                  stroke="#c6d6df"
+                  strokeWidth="1"
                 />
-                <circle cx="302" cy="116" r="35" fill="#f7e2a7" />
-                <path d="m310 85-31 37h20l-8 30 33-41h-21Z" fill="#3c5260" />
-                <rect
-                  x="265"
-                  y="168"
-                  width="77"
-                  height="18"
-                  rx="9"
-                  fill="#3c5260"
-                />
-                <text x="286" y="180" fontSize="9" fill="#fff8e6">
-                  Let’s play
+                {[10, 18, 30, 17, 40, 26, 14, 34, 46, 23, 13, 32, 20, 10].map((h, i) => (
+                  <path
+                    key={i}
+                    d={`M${37 + i * 14} ${109 - h / 2}v${h}`}
+                    stroke="#6d8b9b"
+                    strokeWidth="4"
+                    strokeLinecap="round"
+                  />
+                ))}
+                <text x="18" y="163" fontSize="11" fill="#405e70">
+                  Tell me how you scaled it.
+                </text>
+                <circle cx="24" cy="188" r="6" fill="#dceadd" />
+                <text x="38" y="191" fontSize="9" fill="#627883">
+                  Listening · 04:32
                 </text>
               </g>
-              <g transform="translate(112 264)">
+              <g transform="translate(253 143) rotate(4 128 86)">
                 <rect
-                  width="337"
-                  height="38"
-                  rx="19"
+                  width="258"
+                  height="176"
+                  rx="10"
                   fill="#fffefa"
                   stroke="#b9cbd7"
                 />
-                <text x="19" y="24" fontSize="11" fill="#526c7b">
-                  Make a little game about catching stars
+                <text x="18" y="29" fontSize="14" fill="#304b5b" fontWeight="bold">
+                  Scorecard
                 </text>
-                <circle cx="315" cy="19" r="12" fill="#3c5260" />
-                <path d="m311 19 4-4 4 4m-4-4v9" fill="none" stroke="#fff" />
+                <path d="M18 42h222" stroke="#d3dfe5" />
+                {["Technical", "Projects", "Communication"].map((label, i) => (
+                  <g key={label}>
+                    <text x="18" y={64 + i * 26} fontSize="10" fill="#526c7b">
+                      {label}
+                    </text>
+                    {Array.from({ length: 5 }, (_, j) => (
+                      <rect
+                        key={j}
+                        x={138 + j * 20}
+                        y={56 + i * 26}
+                        width="15"
+                        height="7"
+                        rx="2"
+                        fill={j < [4, 3, 4][i] ? "#6d8b9b" : "#e3ebef"}
+                      />
+                    ))}
+                  </g>
+                ))}
+                <rect x="16" y="132" width="226" height="28" rx="4" fill="#edf2f4" />
+                <text x="25" y="150" fontSize="9" fill="#526c7b">
+                  “We split the queue by tenant.”
+                </text>
               </g>
             </>
           )}
-          {project.cover === "barber" && (
+          {project.cover === "twiggy" && (
             <>
               <path
                 d="M0 280 560 90M0 310 560 120M0 340 560 150"
                 stroke="#dac3b1"
               />
               <circle cx="456" cy="72" r="90" fill="#e2c9b6" />
-              <g transform="translate(53 48) rotate(-4 156 120)">
+              <g transform="translate(44 48) rotate(-5 126 113)">
                 <rect
-                  width="317"
-                  height="243"
-                  rx="8"
+                  width="252"
+                  height="226"
+                  rx="10"
                   fill="#fffaf1"
                   stroke="#cdb49e"
                 />
-                <text
-                  x="22"
-                  y="33"
-                  fontFamily="Georgia, serif"
-                  fontSize="20"
-                  fill="#48362a"
-                >
-                  Royal Barber
+                <text x="18" y="29" fontSize="12" fill="#634a39" fontWeight="bold">
+                  On the menu
                 </text>
-                <path d="M21 48h274" stroke="#e1d4c5" />
-                <text x="22" y="72" fontSize="10" fill="#826b59">
-                  CHOOSE YOUR TIME
+                <text x="18" y="47" fontSize="9" fill="#826b59">
+                  A little heat, plenty of choice.
                 </text>
-                {["M", "T", "W", "T", "F", "S", "S"].map((d, i) => (
-                  <text
-                    key={i}
-                    x={26 + i * 40}
-                    y="98"
-                    fontSize="9"
-                    fill="#826b59"
-                  >
-                    {d}
-                  </text>
-                ))}
-                {Array.from({ length: 21 }, (_, i) => (
-                  <g key={i}>
-                    <rect
-                      x={17 + (i % 7) * 40}
-                      y={109 + Math.floor(i / 7) * 36}
-                      width="33"
-                      height="29"
-                      rx="4"
-                      fill={i === 10 ? "#8b4f35" : "#f3ece1"}
-                    />
-                    <text
-                      x={29 + (i % 7) * 40}
-                      y={128 + Math.floor(i / 7) * 36}
-                      fontSize="10"
-                      fill={i === 10 ? "#fff" : "#76614f"}
-                    >
-                      {i + 1}
+                <path d="M18 59h216" stroke="#e1d4c5" />
+                {[
+                  ["Chilli paneer", "₹240"],
+                  ["Masala dosa", "₹160"],
+                  ["Spicy rice bowl", "₹220"],
+                ].map(([dish, price], i) => (
+                  <g key={dish} transform={`translate(18 ${73 + i * 45})`}>
+                    <rect width="29" height="29" rx="6" fill="#eedecb" />
+                    <circle cx="14.5" cy="14.5" r="9" fill="#fff8e9" stroke="#d7bda3" />
+                    <path d="m10 13 6-3 4 7-7 3Z" fill={["#aa7250", "#b59a62", "#81916b"][i]} />
+                    <text x="40" y="18" fontSize="10" fill="#634a39">
+                      {dish}
                     </text>
+                    <text x="205" y="18" textAnchor="end" fontSize="10" fill="#826b59">
+                      {price}
+                    </text>
+                    <path d="M0 36h216" stroke="#eee3d5" />
                   </g>
                 ))}
               </g>
-              <g transform="translate(328 136) rotate(7 84 80)">
-                <rect width="177" height="150" rx="8" fill="#473a2f" />
-                <path
-                  d="M15 46h147M15 111h147"
-                  stroke="#776353"
-                  strokeDasharray="3 4"
-                />
-                <text
-                  x="20"
-                  y="29"
-                  fill="#d9c2a3"
-                  fontSize="9"
-                  letterSpacing="2"
-                >
-                  YOUR APPOINTMENT
-                </text>
-                <text
-                  x="20"
-                  y="77"
-                  fill="#fff3df"
-                  fontSize="24"
-                  fontFamily="Georgia, serif"
-                >
-                  A little time
-                </text>
-                <text
-                  x="20"
-                  y="99"
-                  fill="#fff3df"
-                  fontSize="24"
-                  fontFamily="Georgia, serif"
-                >
-                  for yourself.
-                </text>
-                <text x="20" y="133" fill="#d9c2a3" fontSize="10">
-                  BOOKED &amp; CONFIRMED
-                </text>
-              </g>
-            </>
-          )}
-          {project.cover === "expenses" && (
-            <>
-              <circle cx="77" cy="255" r="120" fill="#e4dbb9" />
-              <path
-                d="M400 0v340M430 0v340M460 0v340M490 0v340M520 0v340"
-                stroke="#e0d6b7"
-              />
-              <g transform="translate(62 64) rotate(-6 100 110)">
+              <g transform="translate(284 148) rotate(4 126 79)">
                 <rect
-                  width="201"
-                  height="223"
-                  rx="5"
-                  fill="#faf8ee"
-                  stroke="#d1c59e"
-                />
-                <text
-                  x="20"
-                  y="30"
-                  fontSize="11"
-                  fill="#716344"
-                  letterSpacing="1"
-                >
-                  BANK EXPORT .CSV
-                </text>
-                <path d="M20 44h160" stroke="#d8cdae" />
-                {[0, 1, 2, 3, 4, 5].map((i) => (
-                  <g key={i}>
-                    <text
-                      x="20"
-                      y={67 + i * 26}
-                      fill="#9c8e6b"
-                      fontFamily="monospace"
-                      fontSize="9"
-                    >{`0${i + 1}, transfer, …`}</text>
-                    <path d={`M20 ${75 + i * 26}h160`} stroke="#e9e0c9" />
-                  </g>
-                ))}
-              </g>
-              <g transform="translate(225 86) rotate(4 143 98)">
-                <rect
-                  width="283"
-                  height="195"
+                  width="254"
+                  height="158"
                   rx="10"
-                  fill="#fffdf6"
-                  stroke="#c8bc95"
+                  fill="#fffefa"
+                  stroke="#cdb49e"
                 />
-                <text
-                  x="20"
-                  y="29"
-                  fill="#4f4936"
-                  fontWeight="bold"
-                  fontSize="13"
-                >
-                  A second look, before you split.
+                <text x="18" y="25" fontSize="11" fill="#634a39" fontWeight="bold">
+                  Twiggy Genie
                 </text>
-                <path d="M20 46h243" stroke="#e7dec5" />
-                <Check x={27} y={70} />
-                <text x="44" y="74" fontSize="10" fill="#6c674f">
-                  Transactions imported
+                <rect x="16" y="39" width="222" height="30" rx="8" fill="#f0e2d6" />
+                <text x="27" y="58" fontSize="10" fill="#634a39">
+                  kuch teekha, 300 ke andar
                 </text>
-                <rect
-                  x="18"
-                  y="92"
-                  width="247"
-                  height="45"
-                  rx="5"
-                  fill="#f4e8cb"
-                />
-                <path d="m31 102 8 18H23Z" fill="none" stroke="#896723" />
-                <text x="49" y="110" fontSize="10" fill="#745b29">
-                  Possible duplicate
+                <text x="18" y="91" fontSize="11" fill="#71634e">
+                  3 dishes under ₹300
                 </text>
-                <text x="49" y="125" fontSize="9" fill="#745b29">
-                  Your approval needed
-                </text>
-                <rect
-                  x="156"
-                  y="153"
-                  width="108"
-                  height="24"
-                  rx="12"
-                  fill="#6a6c44"
-                />
-                <text x="174" y="169" fontSize="10" fill="#fffdf0">
-                  Review entries
+                <rect x="18" y="109" width="132" height="30" rx="6" fill="#7b5c45" />
+                <text x="84" y="128" textAnchor="middle" fontSize="10" fill="#fff8ec">
+                  Confirm order
                 </text>
               </g>
             </>

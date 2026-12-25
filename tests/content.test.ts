@@ -5,8 +5,8 @@ import { join } from "node:path";
 import { projects } from "../src/content/projects.ts";
 import { profileLinks, site } from "../src/content/site.ts";
 
-test("all six projects have complete, unique, valid content", () => {
-  assert.equal(projects.length, 6);
+test("all five projects have complete, unique, valid content", () => {
+  assert.equal(projects.length, 5);
   assert.equal(
     new Set(projects.map((project) => project.slug)).size,
     projects.length,
@@ -16,9 +16,8 @@ test("all six projects have complete, unique, valid content", () => {
     [
       "tender-agent",
       "slack-hr-agent",
-      "blink",
-      "royal-barber",
-      "shared-expenses",
+      "screenly",
+      "twiggy-genie",
       "smartbite",
     ],
   );
@@ -35,7 +34,7 @@ test("all six projects have complete, unique, valid content", () => {
     assert.match(project.slug, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
     assert.ok(["ai", "web", "mobile"].includes(project.category));
     assert.ok(
-      ["tender", "slack", "blink", "barber", "expenses", "smartbite"].includes(
+      ["tender", "slack", "screenly", "twiggy", "smartbite"].includes(
         project.cover,
       ),
     );

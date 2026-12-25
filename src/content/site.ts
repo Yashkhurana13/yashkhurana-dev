@@ -22,11 +22,11 @@ export const site = {
     "Node.js",
     "React",
     "Next.js",
-    "Django",
     "LLM agents & MCP",
+    "LangChain",
+    "LangGraph",
     "Gemini",
     "PostgreSQL",
-    "Prisma",
     "Docker",
     "AWS",
   ],
@@ -46,7 +46,7 @@ export const site = {
     {
       title: "Proof that it works",
       description:
-        "Benchmarks and tests before claims: a 25-site evaluation set for the tender agent, 263 automated tests on Blink.",
+        "Benchmarks and tests before claims: a 25-site evaluation set for the tender agent, 80+ automated tests on Screenly.",
       symbol: "data",
     },
   ],

@@ -1,6 +1,6 @@
 export type ProjectCategory = "ai" | "web" | "mobile";
 export type ProjectCover =
-  "tender" | "slack" | "blink" | "barber" | "expenses" | "smartbite";
+  "tender" | "slack" | "screenly" | "twiggy" | "smartbite";
 
 export type Project = {
   slug: string;
@@ -79,74 +79,47 @@ export const projects: Project[] = [
     },
   },
   {
-    slug: "blink",
-    title: "Blink",
+    slug: "screenly",
+    title: "Screenly",
     category: "ai",
-    tag: "AI app",
+    tag: "Voice AI agent",
     summary:
-      "Type one sentence and get a working web app or game in seconds. The code streams in live, the app runs in a sandbox, and you can remix it in plain English.",
-    tech: [
-      "TypeScript",
-      "Node",
-      "LLM streaming (SSE)",
-      "sandboxed iframes + CSP",
-    ],
-    githubUrl: "https://github.com/Yashkhurana13/blink",
-    demoUrl: "https://blink.yashkhurana.dev",
-    image: "",
-    cover: "blink",
-    details: {
-      problem:
-        "Turning an idea for a small web app or game into something you can try usually starts with writing code.",
-      built:
-        "A prompt-to-app experience: describe an idea in one sentence, watch the code stream in, then try and remix the result in plain English.",
-      how: "A TypeScript and Node app streams generated code using server-sent events (SSE). The generated app runs in a sandboxed iframe with a Content Security Policy (CSP).",
-      results:
-        "Live at blink.yashkhurana.dev: a working web app or game in about 5 seconds, which you can try in the sandbox and remix with another prompt.",
-    },
-  },
-  {
-    slug: "royal-barber",
-    title: "Royal Barber",
-    category: "web",
-    tag: "Full-stack web app",
-    summary:
-      "A salon booking platform: time-slot booking, customer and admin dashboards, OTP login, Razorpay payments and refunds, and an AI support assistant.",
-    tech: ["Django", "Python", "MySQL", "Razorpay", "Gemini"],
-    githubUrl: "https://github.com/Yashkhurana13/royal-barber",
-    demoUrl: "https://royalbarber.yashkhurana.dev",
-    image: "",
-    cover: "barber",
-    details: {
-      problem:
-        "Salon bookings need a clear way to choose time slots, manage appointments and handle payments and refunds.",
-      built:
-        "A salon booking platform with customer and admin dashboards, OTP login, Razorpay payments and refunds, and an AI support assistant.",
-      how: "Django and MySQL support bookings and dashboards. Customers log in with an OTP, book a time slot and pay through Razorpay. Gemini powers the support assistant.",
-      results:
-        "Live at royalbarber.yashkhurana.dev with demo logins: booking with 10-minute slot holds, server-verified Razorpay payments and refunds, and 441 automated tests.",
-    },
-  },
-  {
-    slug: "shared-expenses",
-    title: "Shared Expenses + CSV Import",
-    category: "web",
-    tag: "Web app · Fintech",
-    summary:
-      "A Splitwise-style app that imports messy bank CSVs, flags duplicates, math errors and membership problems, and asks for approval instead of guessing.",
-    tech: ["JavaScript", "data validation", "anomaly detection"],
-    githubUrl: "https://github.com/Yashkhurana13/SplitWise",
+      "An AI voice interviewer for first-round engineering hiring. It studies the resume and job description, plans the interview, holds it by voice and gives recruiters a scorecard backed by quotes.",
+    tech: ["Python", "LiveKit Agents", "Deepgram", "Gemini", "Next.js", "PostgreSQL"],
+    githubUrl: "https://github.com/Yashkhurana13/ai-interviewer",
     demoUrl: "",
     image: "",
-    cover: "expenses",
+    cover: "screenly",
     details: {
       problem:
-        "Messy bank CSVs can contain duplicate transactions, math errors and expenses that do not match the group's membership.",
+        "A first screening call takes an engineer or recruiter about 45 minutes, and the notes that come out of it are hard to compare between candidates.",
       built:
-        "A Splitwise-style shared-expense app with CSV import, validation and an approval step for uncertain entries.",
-      how: "JavaScript validation and anomaly detection flag duplicates, math errors and membership problems during import. Flagged entries ask for approval instead of being silently accepted.",
+        "A voice interviewer that plans each interview from the job description and resume, asks follow-up questions live, and turns the conversation into a scorecard. A person always makes the hiring decision.",
+      how: "Three roles share the live call: a talker keeps the conversation flowing, a judge spots claims made without proof, and a third role asks up to three cross-questions per topic. Code, not the model, controls the plan and the clock. After the call, code checks every quote behind a score against the transcript.",
       results:
-        "A reviewable CSV import flow that surfaces problematic entries before they become shared expenses.",
+        "A working prototype that covers the full flow, from consent and resume upload to the voice interview, recording and scorecard, with 80+ automated tests. Next step: a recorded demo interview.",
+    },
+  },
+  {
+    slug: "twiggy-genie",
+    title: "Twiggy Genie",
+    category: "web",
+    tag: "AI assistant · MCP server",
+    summary:
+      "A food-ordering site with an assistant you can talk to in English, Hindi or Hinglish. The AI suggests, code checks the rules, and nothing is ordered without your yes.",
+    tech: ["Next.js", "TypeScript", "PostgreSQL", "MCP", "Vercel AI SDK", "Gemini"],
+    githubUrl: "https://github.com/Yashkhurana13/twiggy-genie",
+    demoUrl: "https://twiggy-genie-five-theta.vercel.app",
+    image: "",
+    cover: "twiggy",
+    details: {
+      problem:
+        "An assistant that can order for you can also order the wrong thing: a dish with an allergen, something over budget, or a meal you never agreed to.",
+      built:
+        "A full ordering site with 120 restaurants and 3,000 dishes, plus an assistant that works by chat or voice. Other AI clients can order through the same MCP server. Payments and deliveries are simulated.",
+      how: "The model only suggests. Code enforces diet, allergy and budget limits and reads the final yes, and the model never receives the ID needed to place an order. If one model is busy, the next takes over, and a basic mode keeps ordering working without any AI.",
+      results:
+        "Live with ready-made demo profiles. Replies that need an AI model took about 2.4 seconds (median) in the latest test run.",
     },
   },
   {
