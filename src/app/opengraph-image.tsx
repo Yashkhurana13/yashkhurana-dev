@@ -5,7 +5,7 @@ import { site } from "@/content/site";
 
 export const dynamic = "force-static";
 export const alt =
-  "Yash Khurana — AI agents and web apps, built to earn their keep.";
+  "Yash Khurana — AI agents, voice AI and the platforms that run them.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -48,9 +48,9 @@ export default async function OpenGraphImage() {
         style={{
           display: "flex",
           flexDirection: "column",
-          marginTop: 102,
+          marginTop: 76,
           fontFamily: "Instrument Serif",
-          fontSize: 90,
+          fontSize: 72,
           letterSpacing: "-2px",
           lineHeight: 1.12,
         }}
@@ -71,7 +71,7 @@ export default async function OpenGraphImage() {
           color: "#6b655c",
         }}
       >
-        <span>AI agents · Automation · Full-stack web apps</span>
+        <span>LLM agents · Voice AI · Full-stack platforms</span>
         <span>yashkhurana.dev</span>
       </div>
     </div>,

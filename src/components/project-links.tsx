@@ -9,6 +9,10 @@ export function ProjectLinks({
   project: Project;
   detail?: boolean;
 }) {
+  if (detail && project.caseStudy && !project.githubUrl && !project.demoUrl) {
+    return null;
+  }
+
   return (
     <div className="project-links">
       {!detail && (
@@ -39,9 +43,9 @@ export function ProjectLinks({
           Live demo
           <Arrow diagonal />
         </a>
-      ) : (
+      ) : !project.caseStudy ? (
         <span className="demo-soon">Live demo — soon</span>
-      )}
+      ) : null}
     </div>
   );
 }

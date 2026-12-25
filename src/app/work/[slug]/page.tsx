@@ -108,12 +108,13 @@ export default async function ProjectPage({
         <section aria-labelledby="links">
           <h2 id="links">Explore the project</h2>
           <div>
-            <ProjectLinks project={project} detail />
-            {project.caseStudy && (
+            {project.caseStudy ? (
               <p className="professional-note">
                 Professional work. This write-up describes the workflow; source
                 code and internal data are private.
               </p>
+            ) : (
+              <ProjectLinks project={project} detail />
             )}
           </div>
         </section>

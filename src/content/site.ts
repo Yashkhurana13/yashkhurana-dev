@@ -6,15 +6,15 @@ export const site = {
   resumeUrl: "/resume.pdf",
   githubUrl: "https://github.com/Yashkhurana13",
   linkedinUrl: "https://www.linkedin.com/in/yashkhurana13",
-  title: "Yash Khurana — AI engineer: LLM agents & full-stack",
+  title: "Yash Khurana — AI engineer: LLM agents, voice AI & full-stack",
   description:
-    "Yash Khurana builds LLM agents and full-stack web apps. B.Tech 2027, shipping production AI agents at an AI product studio. Open to internships that lead to full-time.",
+    "Yash Khurana builds autonomous LLM agents, voice AI and the full-stack platforms that run them. B.Tech 2027. Open to AI internships that lead to full-time.",
   hero: {
     eyebrow: "Open to internships → full-time · available now",
-    heading: "AI agents and web apps,",
-    accent: "built to earn their keep.",
+    heading: "AI agents, voice AI and the platforms",
+    accent: "that run them.",
     intro:
-      "I'm Yash, a CS student (B.Tech 2027) who ships production AI agents. At an AI product studio I built an agent that writes, tests and repairs its own web scrapers, used by QA across 280+ tender sites. I'm looking for an early-stage startup where I can grow into a full-time engineer.",
+      "I'm Yash, an AI engineer who builds autonomous LLM agents, voice AI and the full-stack platforms behind them. I built an agent that writes, tests and repairs its own web scrapers, used by QA across 280+ government tender sites. I'm looking for an AI internship at an early-stage startup that can grow into a full-time role.",
   },
   skills: [
     "Python",
@@ -25,33 +25,35 @@ export const site = {
     "LLM agents & MCP",
     "LangChain",
     "LangGraph",
+    "LiveKit",
     "Gemini",
     "PostgreSQL",
     "Docker",
     "AWS",
+    "Terraform",
   ],
   strengths: [
     {
-      title: "LLM agents, end to end",
+      title: "Agents that fix their own mistakes",
       description:
-        "Agents with real tools: MCP, browser automation, self-repair loops and the checks that tell you when they're wrong.",
+        "Custom MCP tools, validation gates and self-repair loops.",
       symbol: "agent",
     },
     {
-      title: "Full-stack product work",
+      title: "Full-stack and cloud",
       description:
-        "From database to UI: payments, auth, real-time updates, and deploys that stay up.",
+        "Next.js and PostgreSQL through to AWS deploys, OAuth 2.0 connectors and role-based access.",
       symbol: "app",
     },
     {
-      title: "Proof that it works",
+      title: "AI with guardrails",
       description:
-        "Benchmarks and tests before claims: a 25-site evaluation set for the tender agent, 80+ automated tests on Screenly.",
+        "Code controls the rules, the clock and the final yes, backed by automated tests.",
       symbol: "data",
     },
   ],
   about:
-    "Computer Science student (B.Tech 2027) who already ships production AI agents at an AI product studio in Hyderabad. Oracle Certified Generative AI Professional and Data Science Professional. Top 1,500 in Google Big Code 2026. Available immediately, remote or relocation.",
+    "AI/ML intern at an AI product studio in Hyderabad and B.Tech Computer Science student (2027). I work with LangChain, LangGraph, MCP, Python, TypeScript and AWS, and I like taking products from first idea to deployment. Oracle Certified Generative AI and Data Science Professional. Top 1,500 in Google Big Code 2026.",
   contact: {
     heading: "Hiring for an early-stage team?",
     description: "Let's talk. I reply within 24 hours.",
