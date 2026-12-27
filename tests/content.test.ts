@@ -5,8 +5,8 @@ import { join } from "node:path";
 import { projects } from "../src/content/projects.ts";
 import { profileLinks, site } from "../src/content/site.ts";
 
-test("all four projects have complete, unique, valid content", () => {
-  assert.equal(projects.length, 4);
+test("all five projects have complete, unique, valid content", () => {
+  assert.equal(projects.length, 5);
   assert.equal(
     new Set(projects.map((project) => project.slug)).size,
     projects.length,
@@ -14,6 +14,7 @@ test("all four projects have complete, unique, valid content", () => {
   assert.deepEqual(
     projects.map((project) => project.slug),
     [
+      "app-hosting-platform",
       "tender-agent",
       "slack-hr-agent",
       "screenly",
@@ -33,7 +34,7 @@ test("all four projects have complete, unique, valid content", () => {
     assert.match(project.slug, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
     assert.ok(["ai", "web"].includes(project.category));
     assert.ok(
-      ["tender", "slack", "screenly", "twiggy"].includes(
+      ["platform", "tender", "slack", "screenly", "twiggy"].includes(
         project.cover,
       ),
     );
@@ -49,7 +50,7 @@ test("all four projects have complete, unique, valid content", () => {
     for (const key of ["problem", "built", "how", "results"] as const)
       assert.ok(detail[key].length, `${project.slug}: ${key} is required`);
   }
-  for (const project of projects.slice(0, 2)) {
+  for (const project of projects.slice(0, 3)) {
     assert.ok(project.caseStudy);
     assert.ok(Array.isArray(project.caseStudy.how));
     assert.equal(project.githubUrl, undefined);

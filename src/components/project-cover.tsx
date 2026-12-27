@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { Project } from "@/content/projects";
 
 const palettes = {
+  platform: "#e3e6ea",
   tender: "#e5ebe1",
   slack: "#e9e3ed",
   screenly: "#dfe8ee",
@@ -42,6 +43,84 @@ export function ProjectCover({ project }: { project: Project }) {
       >
         <rect width="560" height="340" fill={palettes[project.cover]} />
         <g fontFamily="Arial, sans-serif">
+          {project.cover === "platform" && (
+            <>
+              <path
+                d="M0 290 560 70M0 340 560 120M0 240 560 20"
+                stroke="#ced4dc"
+                strokeWidth="1"
+              />
+              <g transform="translate(48 50) rotate(-5 112 109)">
+                <rect
+                  width="224"
+                  height="218"
+                  rx="9"
+                  fill="#f8f9fb"
+                  stroke="#bbc5d1"
+                />
+                <path d="M0 34H224" stroke="#d7dde5" />
+                <circle cx="17" cy="17" r="3" fill="#8293a7" />
+                <text x="29" y="21" fontSize="11" fill="#4d6077">
+                  Deployments
+                </text>
+                {["web", "api", "worker"].map((app, i) => (
+                  <g key={app} transform={`translate(16 ${57 + i * 47})`}>
+                    <rect width="192" height="34" rx="4" fill="#e9edf2" />
+                    <text x="12" y="21" fontSize="11" fill="#36485e">
+                      {app}
+                    </text>
+                    <circle cx="116" cy="17" r="3" fill="#678b75" />
+                    <text x="127" y="21" fontSize="9" fill="#526c5c">
+                      healthy
+                    </text>
+                  </g>
+                ))}
+              </g>
+              <g transform="translate(246 104) rotate(4 133 92)">
+                <rect width="267" height="191" rx="9" fill="#2b394c" />
+                <circle cx="17" cy="17" r="3" fill="#91a1b6" />
+                <circle cx="29" cy="17" r="3" fill="#91a1b6" />
+                <circle cx="41" cy="17" r="3" fill="#91a1b6" />
+                <text
+                  x="19"
+                  y="54"
+                  fill="#f0f3f8"
+                  fontSize="11"
+                  fontFamily="monospace"
+                >
+                  $ deploy github repo
+                </text>
+                <g fill="#bbcbdc" fontSize="10" fontFamily="monospace">
+                  <text x="19" y="81">
+                    ↳ building container
+                  </text>
+                  <text x="19" y="102">
+                    ↳ health checks passed
+                  </text>
+                  <text x="19" y="123">
+                    ↳ moving traffic
+                  </text>
+                </g>
+                <rect
+                  x="18"
+                  y="145"
+                  width="231"
+                  height="27"
+                  rx="4"
+                  fill="#466478"
+                />
+                <text
+                  x="28"
+                  y="162"
+                  fill="#edf5fa"
+                  fontSize="10"
+                  fontFamily="monospace"
+                >
+                  app is live
+                </text>
+              </g>
+            </>
+          )}
           {project.cover === "tender" && (
             <>
               <path

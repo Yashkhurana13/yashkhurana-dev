@@ -818,6 +818,27 @@ svg {
     display: none;
   }
 }
+@media (width > 720px) {
+  .project-card:first-child:nth-last-child(odd):not(:only-child) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .project-card:first-child:nth-last-child(odd):not(:only-child) .cover-link {
+    position: relative;
+    min-height: 280px;
+  }
+  .project-card:first-child:nth-last-child(odd):not(:only-child) .project-cover {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+  .project-card:first-child:nth-last-child(odd):not(:only-child) .project-card-body {
+    padding: 30px;
+    justify-content: center;
+  }
+}
 @media (max-width: 720px) {
   html {
     scroll-padding-top: 135px;

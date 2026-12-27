@@ -1,5 +1,5 @@
 export type ProjectCategory = "ai" | "web";
-export type ProjectCover = "tender" | "slack" | "screenly" | "twiggy";
+export type ProjectCover = "platform" | "tender" | "slack" | "screenly" | "twiggy";
 
 export type Project = {
   slug: string;
@@ -23,6 +23,35 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    slug: "app-hosting-platform",
+    title: "Agent and App Hosting Platform",
+    category: "web",
+    tag: "Cloud platform · Professional work",
+    summary:
+      "One control centre where companies run their AI agents, connect business tools and host apps. I built its app hosting on AWS, managed databases, OAuth 2.0 connectors, and sign-in and permission features. Team product.",
+    tech: ["TypeScript", "AWS (ECS, RDS, KMS)", "PostgreSQL", "OAuth 2.0", "MCP", "Keycloak"],
+    demoUrl: "",
+    image: "",
+    cover: "platform",
+    caseStudy: {
+      problem:
+        "Teams building with AI agents end up with apps, databases, logins and business tools spread across many services. Each new app needs its own deployment setup, and each connected tool is another shared key to protect.",
+      built:
+        "My part of a team product: the app-hosting engine, managed databases, OAuth 2.0 connectors, and authentication and role-based permission features on the team's single sign-on.",
+      how: [
+        "Deploy — take a GitHub repo, then build and run up to 5 containers per app on AWS ECS, similar to Heroku.",
+        "Release safely — move traffic only after health checks pass, so a failed release leaves the live app running.",
+        "Store — give each app a managed PostgreSQL database on RDS, with point-in-time restore across the last 7 days.",
+        "Connect — let AI agents use customers' MCP servers and web APIs through OAuth 2.0, including a Zoho CRM connector with 11 agent tools.",
+        "Control access — organisation invites, workspace switching, device sessions and per-role permissions on Keycloak.",
+      ],
+      hardParts:
+        "Agents need access to business tools without anyone sharing a key. Tokens are encrypted with AWS KMS and renew themselves, so a connection keeps working without exposing a secret.",
+      results:
+        "A team can go from a GitHub repo to a running app with its own database, sign-in and connected tools in one place. Built with a team and running in its development environment.",
+    },
+  },
   {
     slug: "tender-agent",
     title: "Tender Copilot",
